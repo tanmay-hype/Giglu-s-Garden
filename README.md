@@ -1,4 +1,4 @@
-# 🌸 Her Garden: "she loves flowers… so I coded her a garden that never wilts"
+# 🌸 Giglu's Garden: "she loves flowers… so I coded her a garden that never wilts"
 
 A 20-second 3D reel made **entirely with code**: React + Three.js (React Three Fiber).
 
@@ -8,27 +8,6 @@ A 20-second 3D reel made **entirely with code**: React + Three.js (React Three F
 - 200,000 blades of grass grow in tufts.
 - At the end the **fireflies fly in and write "for you"** in the air, with little glowing hearts.
 
-Made by **[@arpita_techai](https://instagram.com/arpita_techai)**
-
-## Run it (VS Code)
-You need **Node.js 18+** (https://nodejs.org).
-
-```bash
-cd her-garden
-npm install
-npm run dev
-```
-
-Then open one of these in Chrome:
-
-| Link | What you see |
-|---|---|
-| http://localhost:5173/?reel&code | the reel exactly as posted: garden on top, code typing below |
-| http://localhost:5173/?reel | the reel full screen, no code editor |
-| http://localhost:5173/ | the interactive garden: scroll to walk, click a flower |
-
-The reel plays by itself and loops every 20 seconds.
-Add `&q=medium` or `&q=low` to the link if your laptop is slow, for example `http://localhost:5173/?reel&code&q=medium`.
 
 ## Make it yours ✏️
 | What to change | Where |
